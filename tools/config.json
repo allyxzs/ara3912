@@ -1,0 +1,33 @@
+{
+ "n": 3912,
+ "name": "Cushion Builder Coach",
+ "function": "hands-on coach for emergency fund with weekly challenges and progress tracking",
+ "palette": "#facc15",
+ "layout": "rail",
+ "port": 39120,
+ "defaults": [
+  188,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  2256.0,
+  846.0,
+  50.0,
+  1410.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 28 #facc1545 16 28 16 18 20 V96 #facc1530 92 46 92 60 102 #facc1574 92 90 92 102 96 V20 #facc1592 16 75 16 60 28Z\" fill=\"#facc15\"/></svg>"
+}
